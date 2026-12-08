@@ -42,6 +42,7 @@ Work Experience
 Service & Awards
 ======
 * Brandeis Michtom School of Computer Science 2022 Outstanding Research Award
+* [Linguist of the Month](https://www.bc.edu/content/bc-web/schools/morrissey/departments/eastern-slavic-german/undergraduate/linguistics/linguist-of-the-month.html), Boston College Linguistics Program, September 2026 (inaugural)
 * Co-organizer of Second Workshop on Multimodal Semantic Representations ([MMSR II](https://mmsr-workshop.github.io/)) at IWCS 2025
 * Program Committee, International Workshop on Designing Meaning Representations (DMR), 2025, 2026
 * Mentor, ACL Student Research Workshop (SRW), 2025
